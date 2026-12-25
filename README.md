@@ -38,12 +38,12 @@ USD, EUR, GBP, CAD, AUD, NZD, CHF, SEK, NOK, DKK, PLN, CZK, AED, SAR, QAR, KWD, 
 
 ## Requirements
 
-- MyBill 1.0.50 or newer
+- MyBill 1.0.61 or newer
 - A licensed MyBill installation
 
 ## Version
 
-Current release: **1.0.0**. See [CHANGELOG.md](CHANGELOG.md) and the [Releases](https://github.com/mybill-self/mybill-checkoutcom/releases) page.
+Current release: **1.0.1**. See [CHANGELOG.md](CHANGELOG.md) and the [Releases](https://github.com/mybill-self/mybill-checkoutcom/releases) page.
 
 ## Support
 
